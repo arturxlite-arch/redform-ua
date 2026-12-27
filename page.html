@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09090a">
+<title>REDFORM — створення сайтів під ключ</title>
+<meta name="description" content="Розробляємо лендінги, корпоративні сайти та інтернет-магазини. Перегляньте ціни, оформте замовлення та стежте за роботою в кабінеті.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23111'/%3E%3Cpath d='M3 30L10 10H17L10 30ZM13 30L20 10H27L20 30ZM23 30L30 10H37L30 30Z' fill='%23ff3030'/%3E%3C/svg%3E">
+<style>STYLE_SOURCE</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0116 0"/></symbol>
+<symbol id="bubble" viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-13 8l-6 2 2-6a9 9 0 1117-4Z"/><path d="M8 10h8M8 14h5"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1.4 14H2.6zM8 10V6a4 4 0 018 0v4"/></symbol>
+<symbol id="monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
+<symbol id="tablet" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+<symbol id="mobile" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="landing" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 13h9M6 16h6"/></symbol>
+<symbol id="company" viewBox="0 0 24 24"><path d="M12 2 1 8l11 6 11-6zM1 12l11 6 11-6M1 16l11 6 11-6"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="logo" href="#"><i></i>REDFORM</a>
+<nav id="links"><a href="#services">Послуги й ціни</a><a href="#process">Етапи роботи</a><a href="#faq">Питання</a></nav>
+<div class="right"><button class="plain chatbtn" data-page="chat" aria-label="Чат"><svg><use href="#bubble"/></svg><span>Чат</span></button>
+<button class="account" data-page="orders"><svg><use href="#user"/></svg><span id="login">Увійти</span></button>
+<button class="menu plain" aria-label="Меню" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 16h18"/></svg></button></div>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<div class="copy">
+<div class="tag"><i></i>Вебстудія повного циклу</div>
+<h1>Створюємо<br>сайти <em>під ключ</em></h1>
+<p>Проєктуємо, розробляємо й запускаємо сайти для бізнесу. Від лендінгу до інтернет-магазину.</p>
+<div class="actions"><button class="red" data-page="new">Замовити сайт</button><a class="btn" href="#services">Переглянути ціни</a></div>
+</div>
+<div class="showcase">
+<div class="space" id="space" role="img" aria-label="Об’ємний макет магазину спортивного взуття">
+<div class="float">
+<div class="model" id="model" data-mode="monitor" aria-hidden="true">
+<div class="frame">
+<div class="window"><b></b><b></b><b></b><span>velor.run</span></div>
+<div class="screen">
+<div class="topline"><strong>VELOR</strong><span>Колекція　 Чоловікам　 Жінкам</span><svg><use href="#bag"/></svg></div>
+<div class="product"><small>СЕРІЯ ДЛЯ БІГУ</small><strong>AERO<br>FLOW</strong><span>До кошика　＋</span></div>
+<div class="meta"><i></i><i></i><i></i><b>3 490 ₴</b></div>
+</div>
+</div>
+<img src="/aero.png" alt="" class="shoe" width="768" height="768" fetchpriority="high">
+<div class="tile code"><svg><use href="#code"/></svg></div>
+<div class="tile cart"><svg><use href="#bag"/></svg></div>
+<svg class="cursor" viewBox="0 0 42 48"><path fill="#fafafa" stroke="#121212" stroke-width="2" d="M4 3 5 39 15 30 22 46 31 42 23 27 37 27Z"/></svg>
+</div></div></div>
+<div id="switches" role="group" aria-label="Перегляд макета на пристрої">
+<button aria-pressed="true" data-mode="monitor" aria-label="Комп’ютер" title="Комп’ютер"><svg><use href="#monitor"/></svg></button>
+<button aria-pressed="false" data-mode="tablet" aria-label="Планшет" title="Планшет"><svg><use href="#tablet"/></svg></button>
+<button aria-pressed="false" data-mode="mobile" aria-label="Телефон" title="Телефон"><svg><use href="#mobile"/></svg></button>
+</div>
+</div>
+</div>
+<section id="services"><h2>Послуги й ціни<em>.</em></h2>
+<div class="cards" id="cards"></div>
+<p class="muted">Вказано стартові ціни. Остаточну вартість узгодимо з вами в чаті до початку робіт.</p>
+</section>
+<section id="process"><h2>Етапи роботи<em>.</em></h2>
+<div class="steps">
+<div><h3>Узгодження</h3><p>Ви залишаєте заявку, а ми уточнюємо завдання, розраховуємо вартість і погоджуємо терміни.</p></div>
+<div><h3>Дизайн і розробка</h3><p>Показуємо макет, враховуємо правки й створюємо сторінки для комп’ютерів та смартфонів.</p></div>
+<div><h3>Перевірка й запуск</h3><p>Тестуємо форми та інтеграції, підключаємо домен і передаємо вам доступи до сайту.</p></div>
+</div>
+<button data-page="orders">Перевірити статус замовлення</button>
+</section>
+<section id="faq"><h2>Часті запитання<em>.</em></h2>
+<details><summary>Що потрібно для замовлення?</summary><p>Оберіть тип сайту та коротко опишіть бізнес і мету проєкту. Увійдіть через ChatGPT, щоб надіслати заявку та отримувати відповіді в кабінеті.</p></details>
+<details><summary>Від чого залежить ціна?</summary><p>Від кількості сторінок, складності дизайну, мовних версій та інтеграцій з іншими сервісами. Надсилання заявки безкоштовне.</p></details>
+<details><summary>Як стежити за роботою?</summary><p>У розділі «Замовлення» відкрийте потрібний проєкт. Ви побачите його поточний етап та історію змін. Щоб обговорити деталі, натисніть «Написати куратору».</p></details>
+<details><summary>Ще не знаю, який сайт обрати. Що робити?</summary><p>Розкажіть нам про свій продукт і клієнтів. Допоможемо визначити потрібні сторінки та функції.</p><button data-page="chat">Написати в чат</button></details>
+</section>
+</main>
+<footer class="wrap"><a class="logo" href="#"><i></i>REDFORM</a><button class="red" data-page="chat"><svg><use href="#bubble"/></svg>Обговорити проєкт</button></footer>
+<dialog id="dlg" aria-labelledby="heading">
+<div class="head"><h3 id="heading">Кабінет</h3><button class="close" aria-label="Закрити" id="close">✕</button></div>
+<div id="tabs"></div><div id="content"></div><div id="error" role="alert"></div>
+</dialog>
+<script>CLIENT_SOURCE</script>
+</body></html>
